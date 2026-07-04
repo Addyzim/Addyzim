@@ -12,6 +12,10 @@
   <a href="https://t.me/adnan_zaim"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Addyzim&label=Profile%20Views&color=0A66C2&style=flat-square" alt="Profile views"/>
+</p>
+
 ---
 
 ## 🧠 About Me
@@ -29,19 +33,24 @@ Currently at **Bimi Boo Kids** (top-5 kids app publisher globally), where I own 
 
 ## 🛠 Tech Stack
 
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=mysql&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white"/>
+</p>
 
-**Data Modeling:** Star Schema · OLAP · Dimensional Modeling · ETL/ELT Pipelines  
-**BI Tools:** Tableau · Metabase · ClickHouse · Snowflake · BigQuery  
-**Languages:** SQL (advanced) · Python (pandas, automation) · Vue.js  
-**Other:** A/B Testing · Cohort Analysis · dbt · GitLab CI/CD · Jira
+| | |
+|---|---|
+| **Data Modeling** | Star Schema · OLAP · Dimensional Modeling · ETL/ELT Pipelines |
+| **BI Tools** | Tableau · Metabase · ClickHouse · Snowflake · BigQuery |
+| **Languages** | SQL (advanced) · Python (pandas, automation) · Vue.js |
+| **Other** | A/B Testing · Cohort Analysis · dbt · GitLab CI/CD · Jira |
+
 ---
 
 ## 📊 What I Build
@@ -69,8 +78,8 @@ Currently at **Bimi Boo Kids** (top-5 kids app publisher globally), where I own 
 
 ## 📍 Location & Availability
 
-🌏 Based in **Da Nang, Vietnam** · Open to **fully remote** worldwide  
-🇧🇬 **EU Citizen** (Bulgaria) · Fluent in **English (C2)** & **Russian (native)**  
+🌏 Based in **Da Nang, Vietnam** · Open to **fully remote** worldwide
+🇧🇬 **EU Citizen** (Bulgaria) · Fluent in **English (C2)** & **Russian (native)**
 💼 Available from **July 14, 2026**
 
 ---
