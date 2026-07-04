@@ -36,13 +36,12 @@ Currently at **Bimi Boo Kids** (top-5 kids app publisher globally), where I own 
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
 
 **Data Modeling:** Star Schema · OLAP · Dimensional Modeling · ETL/ELT Pipelines  
-**BI Tools:** Tableau · Power BI · ClickHouse · Snowflake · BigQuery  
+**BI Tools:** Tableau · Metabase · ClickHouse · Snowflake · BigQuery  
 **Languages:** SQL (advanced) · Python (pandas, automation) · Vue.js  
-**Other:** A/B Testing · Cohort Analysis · dbt · GitLab CI/CD · Jira  
-
+**Other:** A/B Testing · Cohort Analysis · dbt · GitLab CI/CD · Jira
 ---
 
 ## 📊 What I Build
